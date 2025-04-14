@@ -1,4 +1,4 @@
-# What Is It
+# Overview
 A graph-based optimization program that pareses and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. 
 
 # Difference 
