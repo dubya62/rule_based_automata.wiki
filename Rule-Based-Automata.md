@@ -1,12 +1,11 @@
 # Rule Based Automata 
 - New implementation for the rule based engine with features like 
-   - uses a graph to represent the entire database
-   - allow matching against the entire database at the same time with better time complexity 
-   - prevent circular rules 
+   - Uses a graph to represent the entire database
+   - Allow matching against the entire database at the same time with better time complexity 
+   - Prevent circular rules 
 
 
 # Implementation 
-
     Need to know the types of input variables for each rule
     Parse Given Databases
         Accept databases as args
