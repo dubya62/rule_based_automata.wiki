@@ -1,8 +1,10 @@
-# Rule Based Automata 
-- New implementation for the rule based engine with features like 
-   - Uses a graph to represent the entire database
-   - Allow matching against the entire database at the same time with better time complexity 
-   - Prevent circular rules 
+# What Is It
+A graph-based optimization program that parese and applies rules to sequences of tokens based on provided metrics 
+
+# Difference 
+Uses a graph to represent the entire database
+Allow matching against the entire database at the same time with better time complexity 
+Prevent circular rules 
 
 
 # Implementation 
