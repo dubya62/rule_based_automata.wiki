@@ -1,8 +1,8 @@
 # Rule Based Automata 
 - New implementation for the rule based engine with features like 
-      - uses a graph to represent the entire database
-      - allow matching against the entire database at the same time with better time complexity 
-      - prevent circular rules 
+   - uses a graph to represent the entire database
+   - allow matching against the entire database at the same time with better time complexity 
+   - prevent circular rules 
 
 
 # Implementation 
