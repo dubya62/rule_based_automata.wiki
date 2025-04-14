@@ -28,10 +28,10 @@ A graph-based optimization program that pareses and applies rules to sequences o
         If there were any replacements made in the list, rerun through the list again (back to step 2)
 
 # Usage
-`python3 rba.py `
+`python3 rba_v2.py `
 
 # Rule Database
-    - "token1 token2 token3"~metric0:metric1=...;
+    -"token1 token2 token3"~metric0:metric1=...;
     -"a"~2 = "a b"~1;
     -"a b c"~2:1 = "chill guy"~1:2;
     -"guy d"~2:1 = "extra chill"~1:2;
