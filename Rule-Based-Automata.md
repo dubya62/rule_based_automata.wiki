@@ -1,5 +1,5 @@
 # Overview
-A graph-based optimization program that pareses and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. 
+A graph-based optimization program that pareses and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. This is the rule based engine (RBE) but using graph. 
 
 # Difference 
 1. Construct a graph to represent the entire database
