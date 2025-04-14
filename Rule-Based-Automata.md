@@ -1,9 +1,10 @@
 # What Is It
-A graph-based optimization program that parese and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. 
+A graph-based optimization program that pareses and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. 
 
 # Difference 
-1. Uses a graph to represent the entire database
+1. Construct a graph to represent the entire database
 2. Allow matching against the entire database at the same time with better time complexity 
+4. Applies optimal replacements based on metrics 
 3. Prevent circular rules 
 
 # Implementation 
@@ -25,3 +26,13 @@ A graph-based optimization program that parese and applies rules to sequences of
             If you reach the head of the tree and there is no replacement, continue to the next starting point
             If there is ever a replacement, replace the matched tokens with the replacement and move the starting index to after the replacement's end
         If there were any replacements made in the list, rerun through the list again (back to step 2)
+
+# Usage
+`python3 rba.py `
+
+# Rule Database
+    - "token1 token2 token3"~metric0:metric1=...;
+    -"a"~2 = "a b"~1;
+    -"a b c"~2:1 = "chill guy"~1:2;
+    -"guy d"~2:1 = "extra chill"~1:2;
+    -"if else if"~3;
