@@ -1,11 +1,10 @@
 # What Is It
-A graph-based optimization program that parese and applies rules to sequences of tokens based on provided metrics 
+A graph-based optimization program that parese and applies rules to sequences of tokens based on provided metrics with detecting and avoiding circular replacement rules. 
 
 # Difference 
-Uses a graph to represent the entire database
-Allow matching against the entire database at the same time with better time complexity 
-Prevent circular rules 
-
+1. Uses a graph to represent the entire database
+2. Allow matching against the entire database at the same time with better time complexity 
+3. Prevent circular rules 
 
 # Implementation 
     Need to know the types of input variables for each rule
